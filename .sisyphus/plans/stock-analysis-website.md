@@ -148,7 +148,7 @@ Final Wave (验证):
 
 ### Wave 1: 基础架构
 
-- [x] 1. **项目脚手架 + Docker Compose**
+- [x] 1. **项目脚手架 + Docker Compose** ✅
 
   **What to do**:
   - 创建项目根目录结构：

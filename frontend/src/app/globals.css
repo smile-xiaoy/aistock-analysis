@@ -11,6 +11,9 @@ body {
   color: var(--foreground);
   background: var(--background);
   font-family: Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 /* TradingView-style scrollbar */
@@ -32,4 +35,43 @@ body {
 }
 .number-down {
   color: #ef4444;
+}
+
+/* Financial data utilities */
+.financial-up {
+  color: #22c55e;
+  background-color: rgba(34, 197, 94, 0.1);
+}
+.financial-down {
+  color: #ef4444;
+  background-color: rgba(239, 68, 68, 0.1);
+}
+.financial-neutral {
+  color: #9ca3af;
+}
+
+/* Glass morphism */
+.glass {
+  background: rgba(30, 30, 46, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Animation utilities */
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+.animate-pulse-slow {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom focus outline */
+.focus-outline {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.focus-outline:focus {
+  outline-color: #3b82f6;
 }
