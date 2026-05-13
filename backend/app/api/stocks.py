@@ -42,7 +42,7 @@ async def search_stocks(keyword: str = Query(..., min_length=1)):
 @router.get("/kline")
 async def stock_kline(
     code: str = Query(..., min_length=1),
-    freq: str = Query("d", regex="^(d|w|m)$"),
+    freq: str = Query("d", pattern="^(d|w|m)$"),
     start: str = Query("2025-01-01"),
     end: str = Query("2025-12-31"),
 ):
@@ -61,7 +61,7 @@ async def stock_kline(
 @router.get("/indicators")
 async def stock_indicators(
     code: str = Query(..., min_length=1),
-    indicator: str = Query(..., regex="^(macd|kdj|rsi|ma|boll)$"),
+    indicator: str = Query(..., pattern="^(macd|kdj|rsi|ma|boll)$"),
     start: str = Query("2025-01-01"),
     end: str = Query("2025-12-31"),
 ):

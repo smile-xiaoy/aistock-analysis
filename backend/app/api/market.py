@@ -22,7 +22,7 @@ async def market_overview():
 
 @router.get("/leader-board")
 async def leader_board(
-    type: str = Query("top_gainers", regex="^(top_gainers|top_losers|top_volume)$"),
+    type: str = Query("top_gainers", pattern="^(top_gainers|top_losers|top_volume)$"),
     limit: int = Query(20, ge=5, le=100),
 ):
     try:
