@@ -1,0 +1,12 @@
+{
+  "active_plan": "/root/my_code/web/.sisyphus/plans/stock-analysis-website.md",
+  "started_at": "2026-05-12T15:17:44.681Z",
+  "session_ids": [
+    "ses_1e8637533ffeJQp6cKDkXknszF"
+  ],
+  "session_origins": {
+    "ses_1e8637533ffeJQp6cKDkXknszF": "direct"
+  },
+  "plan_name": "stock-analysis-website",
+  "agent": "atlas"
+}
